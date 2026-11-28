@@ -3,7 +3,7 @@ const attractionsData = [
     id: "westminster-big-ben",
     name: "Palace of Westminster & Big Ben",
     location: "Westminster, Central London",
-    image: "image/Palace of Westminster & Big Ben.jpg",
+    image: "images/Palace of Westminster & Big Ben.jpg",
     alt: "Palace of Westminster and Big Ben in London",
     shortDesc: "Historic riverside landmark and seat of the UK Parliament in the heart of London.",
     extraInfo: "Located beside Westminster Bridge; allow extra time for security checks when visiting Parliament."
@@ -12,7 +12,7 @@ const attractionsData = [
     id: "tower-of-london",
     name: "Tower of London",
     location: "Tower Hill, Central London",
-    image: "image/Tower of London.jpg",
+    image: "images/Tower of London.jpg",
     alt: "Tower of London historic castle",
     shortDesc: "Historic castle on the north bank of the River Thames, home to the Crown Jewels.",
     extraInfo: "Book tickets in advance and head straight to the Crown Jewels early in the morning to beat queues."
@@ -21,7 +21,7 @@ const attractionsData = [
     id: "british-museum",
     name: "British Museum",
     location: "Bloomsbury, Central London",
-    image: "image/British Museum.jpg",
+    image: "images/British Museum.jpg",
     alt: "British Museum classical facade",
     shortDesc: "World-famous museum dedicated to human history, art, and culture.",
     extraInfo: "General entry is free, though booking a timed slot is recommended on busy days."
@@ -30,7 +30,7 @@ const attractionsData = [
    id: "tower-bridge",
     name: "Tower Bridge",
     location: "Tower Hill / Southwark, London",
-    image: "image/Tower Bridge.jpg",
+    image: "images/Tower Bridge.jpg",
     alt: "Tower Bridge crossing the River Thames in London",
     shortDesc: "Iconic bascule and suspension bridge spanning the River Thames near the Tower of London.",
     extraInfo: "Walk across the glass walkways for views down to the river traffic below."
@@ -39,7 +39,7 @@ const attractionsData = [
     id: "borough-market",
     name: "Borough Market",
     location: "Southwark, Central London",
-   image: "image/Borough Market.jpg",
+   image: "images/Borough Market.jpg",
     alt: "Stalls and produce at Borough Market in London",
     shortDesc: "Historic food market renowned for street food, artisanal produce, and bakeries.",
     extraInfo: "Arrive early or outside peak lunch hours to avoid long queues at popular stalls."
@@ -48,7 +48,7 @@ const attractionsData = [
     id: "hyde-park",
     name: "Hyde Park",
     location: "Central London",
-    image: "image/Hyde Park.jpg",
+    image: "images/Hyde Park.jpg",
     alt: "Walking path and greenery in Hyde Park, London",
     shortDesc: "Expansive Royal Park with lakes, walking trails, and open green spaces.",
     extraInfo: "Great spot for a morning walk near the Serpentine or Kensington Gardens."
@@ -57,7 +57,7 @@ const attractionsData = [
     id: "camden-market",
     name: "Camden Market",
     location: "Camden Town, North London",
-    image: "image/Camden Market.jpg",
+    image: "images/Camden Market.jpg",
     alt: "Stalls and canal area at Camden Market in London",
     shortDesc: "Vibrant market complex famous for independent stalls, global street food, and creative energy.",
     extraInfo: "Great to combine with a stroll along the Regent's Canal towpath."
@@ -66,7 +66,7 @@ const attractionsData = [
     id: "covent-garden",
     name: "Covent Garden",
     location: "West End, Central London",
-    image: "image/Covent Garden.jpg",
+    image: "images/Covent Garden.jpg",
     alt: "Historic piazza and shops in Covent Garden, London",
     shortDesc: "Lively piazza known for boutiques, street performers, dining, and theatres.",
     extraInfo: "Ideal for evening meals, theatre shows, and browsing the historic market hall."
