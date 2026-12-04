@@ -1,0 +1,31 @@
+/* ==========================================
+   Mobile Specific Styles (Screens <= 768px)
+   ========================================== */
+
+@media (max-width: 768px) {
+  /* Switch contact grid to a single column on mobile devices */
+  .contact-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  /* Adjust inner padding so cards do not feel cramped on mobile screens */
+  .contact-card {
+    padding: 1.25rem;
+  }
+
+  /* Prevent automatic zoom on iOS/Safari */
+  .contact-card input[type="text"],
+  .contact-card input[type="email"],
+  .contact-card input[type="tel"],
+  .contact-card textarea {
+    font-size: 16px;
+  }
+
+  /* Make the Send button full width on mobile for easier tapping */
+  .contact-card .submitContainer input[type="submit"] {
+    width: 100%;
+    padding: 0.9rem 1rem;
+  }
+}
